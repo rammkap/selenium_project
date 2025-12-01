@@ -1,0 +1,6 @@
+rule detect_multiple_tests{
+    strings:
+        $a = "TEEEEEEEEEEEEEEEST_HELLO_ORCHESTRATOR"
+        $b = "TEEEEEEEEEEEEEEEST_GOODBYE_ORCHESTRATOR"
+    condition:
+        any of them
